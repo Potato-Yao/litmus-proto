@@ -14,7 +14,13 @@ litmus-proto/
 
 ## Usage
 
-Clone this repository as a sibling directory next to `mods` and `litmus-engine`:
+`litmus-proto` is mounted as a Git submodule at `proto/` in both `mods` (`litmus-mods`) and `litmus-engine`:
+
+```bash
+git submodule update --init
+```
+
+For local cross-repo iteration against a single shared checkout, you can also clone this repository as a sibling directory next to `mods` and `litmus-engine` and override the path via `LITMUS_PROTO_DIR` (or `-PlitmusProtoDir=...` in Gradle):
 
 ```text
 litmus/
@@ -22,5 +28,3 @@ litmus/
 ├── litmus-engine/
 └── mods/
 ```
-
-Alternatively, mount it as a Git submodule at `mods/litmus-server/proto`, or point consumers at a custom path via `LITMUS_PROTO_DIR` (or `-PlitmusProtoDir=...` in Gradle).
