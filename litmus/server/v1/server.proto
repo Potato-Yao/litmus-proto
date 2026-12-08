@@ -314,6 +314,7 @@ message BotTickState {
   uint64 inventory_hash = 32;
   InventoryState inventory = 33;
   RaycastHit raycast = 34;
+  int32 entity_id = 35;
 }
 
 message PaletteEntry {
@@ -386,6 +387,8 @@ message EntityState {
   float pitch = 10;
   float health = 11;
   string held_item = 12;
+  float width = 13;
+  float height = 14;
 }
 
 message EntitySnapshotBatch {
